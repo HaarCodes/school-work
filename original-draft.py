@@ -94,68 +94,68 @@ while True: # infinite loop that repeats until hits a break statement
     if entry.lower() == "done": # makes all letters in done lowercase to accept any version of done written by user
         break # user inputs done and loop finishes
         
-    try:  
-        number = int(entry)  # turns input into integer
-    except ValueError:  # user input is not number
-        print("That's not an integer, try again.")  # prints message
-        continue  # asks user for input again
+    try:
+        number = int(entry) # turns input into integer
+    except ValueError: # user input is not number
+        print("That's not an integer, try again.") # prints message
+        continue # asks user for input again
 
-    if smallest is None or number < smallest:  # checks if input number is the smallest of the numbers
-        smallest = number  # if yes, saves number as the new smallest number
+    if smallest is None or number < smallest: # checks if input number is the smallest of the numbers
+        smallest = number # if yes, saves number as the new smallest number
 
-    if largest is None or number > largest:  # checks if input number is the largest of the numbers
-        largest = number  # if yes, saves number as new largest number 
+    if largest is None or number > largest: # checks if input number is the largest of the numbers
+        largest = number # if yes, saves number as new largest number 
 
 
-if smallest is None:  # once loop has ended, if user typed input done with no numbers entered
-    print("No numbers were entered.")  # print message
-else:  # if user inputed any number/s
-    print("Smallest:", smallest)  # prints smallest number
-    print("Largest:", largest)    # prints largest number 
+if smallest is None: # once loop has ended, if user typed input done with no numbers entered
+    print("No numbers were entered.") # print message
+else: # if user inputed any number/s
+    print("Smallest:", smallest) # prints smallest number
+    print("Largest:", largest) # prints largest number 
 
 
 print() # adding space for next task 
 
 
 # Task 7 - Count vowels in a word (looping over strings)
-word = input("Enter word: ")  # ask the user to type a word
-vowels = "aeiou"  # defines vowel/what is being lookied for in the input
-count = 0  # sets default start count at 0
+word = input("Enter word: ") # ask the user to type a word
+vowels = "aeiou" # defines vowel/what is being lookied for in the input
+count = 0 # sets default start count at 0
 
-for letter in word.lower():  # turn all letters in word lowercase then begins checking each letter
-    if letter in vowels:  # checks if letter is a vowel
-        count = count + 1  # if it's a vowel then adds 1 to the count
+for letter in word.lower(): # turn all letters in word lowercase then begins checking each letter
+    if letter in vowels: # checks if letter is a vowel
+        count = count + 1 # if it's a vowel then adds 1 to the count
 
-print("The word", word, "has", count, "vowels.")  # prints result
+print("The word", word, "has", count, "vowels.") # prints result
 
 
 print() # adding space for next task
 
 
 # Task 8 - Simple stats from a list (looping over lists)
-data = [12, 3, 7, 7, 20, -2, 0, 15, 15, 9]  # the list of numbers provided
+data = [12, 3, 7, 7, 20, -2, 0, 15, 15, 9] # the list of numbers provided
 
-count = 0         # starts default count at 0
-total = 0         # running sum of number starting at 0
-smallest = None   # defaults smallest number starts at None when no numbers inputed
-largest = None    # defaults largest number starts at None when no numbers inputed 
+count = 0 # starts default count at 0
+total = 0 # running sum of number starting at 0
+smallest = None # defaults smallest number starts at None when no numbers inputed
+largest = None # defaults largest number starts at None when no numbers inputed 
 
-for number in data:  # goes through list of numbers one at a time
-    count = count + 1        # keeping track of which numbers it has looked at in the list
-    total = total + number   # add each number to the count to find total
+for number in data: # goes through list of numbers one at a time
+    count = count + 1 # keeping track of which numbers it has looked at in the list
+    total = total + number # add each number to the count to find total
 
-    if smallest is None or number < smallest:  # looks at which number is the smallest
-        smallest = number  # designate the smallest number
+    if smallest is None or number < smallest: # looks at which number is the smallest
+        smallest = number # designate the smallest number
 
-    if largest is None or number > largest:  # compares which number is the larget
-        largest = number  # designates the largest number 
+    if largest is None or number > largest: # compares which number is the larget
+        largest = number # designates the largest number 
 
 # once done running then:
 print("Data:", data) 
-print("Count:", count)    # prints how many numbers are in the list
-print("Sum:", total)      # prints the total sum of the numbers
-print("Min:", smallest)   # prints the smallest number
-print("Max:", largest)    # prints the largest number 
+print("Count:", count) # prints how many numbers are in the list
+print("Sum:", total) # prints the total sum of the numbers
+print("Min:", smallest) # prints the smallest number
+print("Max:", largest) # prints the largest number 
 
 
 print() # adding space for next task
@@ -163,41 +163,41 @@ print() # adding space for next task
 
 # Task 9 - Number guess (bounded attemps, while)
 
-secret = 17        # secret number is 17
-max_attempts = 5   # guess attempts allowed
+secret = 17 # secret number is 17
+max_attempts = 5 # guess attempts allowed
 
-play_again = "yes"  # set yes so game can play at least once through
+play_again = "yes" # set yes so game can play at least once through
 
-while play_again == "yes":  # sets outer loop as one full game
-    attempts = 0      # every game starts with 0 attempts made
-    guessed = False   # becomes True if user guesses right
+while play_again == "yes": # sets outer loop as one full game
+    attempts = 0 # every game starts with 0 attempts made
+    guessed = False # becomes True if user guesses right
 
-    while attempts < max_attempts:  # sets inner loop as number of attempts made until user runs out or guesses right
-        guess_text = input("Guess the number (attempt " + str(attempts + 1) + " of 5): ")  # ask user to guess
+    while attempts < max_attempts: # sets inner loop as number of attempts made until user runs out or guesses right
+        guess_text = input("Guess the number (attempt " + str(attempts + 1) + " of 5): ") # ask user to guess
 
-        try:  
-            guess = int(guess_text)  # turns text into integer
-        except ValueError:  # runs error if guess is not a valid integer
-            print("Whoops, that's not a number! Try again.")  # prints message
-            continue  # ask again without using up an attempt
+        try:
+            guess = int(guess_text) # turns text into integer
+        except ValueError: # runs error if guess is not a valid integer
+            print("Whoops, that's not a number! Try again.") # prints message
+            continue # ask again without using up an attempt
 
-        attempts = attempts + 1  # counting up number of guesses user makes
+        attempts = attempts + 1 # counting up number of guesses user makes
 
-        if guess < secret:    # guess is below the secret number
+        if guess < secret: # guess is below the secret number
             print("Too low") # prints too low
         else: 
-            if guess > secret:  # the guess is above the secret number
+            if guess > secret: # the guess is above the secret number
                 print("Too high") # prints too high
-            else:                 # if guess is not too low and not too high then it must be right
+            else: # if guess is not too low and not too high then it must be right
                 print("Correct!") # print correct
-                guessed = True    # store user has won information
-                break             # leave inner loop 
+                guessed = True # store user has won information
+                break # leave inner loop 
 
 # this runs after the inner loop ends (either from a win or running out of tries)
-    if not guessed:  # user used all attempts without guessing correctly
-        print("Shoot! Out of tries.")  # reveal the secret number
+    if not guessed: # user used all attempts without guessing correctly
+        print("Shoot! Out of tries.") # reveal the secret number
 
-    play_again = input("Play again? (yes/no): ").lower()  # asks user if they want to play again, converts any caps to lowercase to accept input
+    play_again = input("Play again? (yes/no): ").lower() # asks user if they want to play again, converts any caps to lowercase to accept input
 
 print("Until next time, make it so number one.") 
 
@@ -206,13 +206,13 @@ print() # adding space for next task
 
 
 # Task 10 - Tiny ASCII rectangle (nested loops)
-width = int(input("Enter width: "))    # ask user for width and converts to integer
-height = int(input("Enter height: "))  # ask user for height and converts to integer
+width = int(input("Enter width: ")) # ask user for width and converts to integer
+height = int(input("Enter height: ")) # ask user for height and converts to integer
 
-for row in range(height):  # outer loops goes through each row
-    for col in range(width):  # inner loop goes through each spot in row
-        if row == 0 or row == height - 1 or col == 0 or col == width - 1:  # assesses if spot is on edge
-            print("#", end="")  # if spot is on edge prints a # and stay on the same line
-        else:  # if not on edge
-            print(" ", end="")  # prints space
-    print()  # moves to next line when row is finished
+for row in range(height): # outer loops goes through each row
+    for col in range(width): # inner loop goes through each spot in row
+        if row == 0 or row == height - 1 or col == 0 or col == width - 1: # assesses if spot is on edge
+            print("#", end="") # if spot is on edge prints a # and stay on the same line
+        else: # if not on edge
+            print(" ", end="") # prints space
+    print() # moves to next line when row is finished
