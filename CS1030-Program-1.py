@@ -193,7 +193,7 @@ while play_again == "yes":  # sets outer loop as one full game
                 guessed = True    # store user has won information
                 break             # leave inner loop 
 
-    # this runs after the inner loop ends (either from a win or running out of tries)
+# this runs after the inner loop ends (either from a win or running out of tries)
     if not guessed:  # user used all attempts without guessing correctly
         print("Shoot! Out of tries.")  # reveal the secret number
 
